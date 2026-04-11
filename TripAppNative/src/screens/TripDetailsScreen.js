@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { View, Text, StyleSheet, Image, TouchableOpacity, ScrollView, Dimensions } from 'react-native';
+import { View, Text, StyleSheet, Image, TouchableOpacity, ScrollView } from 'react-native';
 import { colors, typography } from '../theme';
 import { ArrowLeft, Car } from 'lucide-react-native';
 import OverviewTab from './tabs/OverviewTab';
@@ -7,8 +7,8 @@ import TripPlanTab from './tabs/TripPlanTab';
 import ExpensesTab from './tabs/ExpensesTab';
 import { mockTrips } from '../data/mockData';
 
-const TripDetailsScreen = ({ navigation, route }: any) => {
-  const [activeTab, setActiveTab] = useState<'Expenses' | 'Trip Plan' | 'Overview'>('Trip Plan');
+const TripDetailsScreen = ({ navigation, route }) => {
+  const [activeTab, setActiveTab] = useState('Trip Plan');
   const trip = route.params?.trip || mockTrips[0]; // use passed trip or fallback to first mock
 
   const renderTabContent = () => {
@@ -55,7 +55,7 @@ const TripDetailsScreen = ({ navigation, route }: any) => {
         {/* Tab Bar */}
         <View style={{ width: '100%', backgroundColor: colors.white }}>
           <View style={styles.tabContainer}>
-             {['Expenses', 'Trip Plan', 'Overview'].map((tab: any) => (
+             {['Expenses', 'Trip Plan', 'Overview'].map((tab) => (
                <TouchableOpacity 
                  key={tab} 
                  style={[styles.tabBtn, activeTab === tab && styles.tabBtnActive]} 

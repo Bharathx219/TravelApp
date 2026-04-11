@@ -6,7 +6,7 @@ import { Plus, Trash, FileText, ChevronDown } from 'lucide-react-native';
 import { useNavigation } from '@react-navigation/native';
 
 const TripPlanTab = () => {
-  const navigation = useNavigation<any>();
+  const navigation = useNavigation();
 
   return (
     <View style={styles.container}>

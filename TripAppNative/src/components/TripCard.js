@@ -1,10 +1,9 @@
 import React from 'react';
 import { View, Text, StyleSheet, Image, TouchableOpacity } from 'react-native';
 import { colors, typography } from '../theme';
-import { Trip } from '../types';
 import { MoreHorizontal, Car, Bike, Plane, Bus, Train } from 'lucide-react-native';
 
-const ModeIcon = ({ mode, color }: { mode: string, color: string }) => {
+const ModeIcon = ({ mode, color }) => {
   switch (mode) {
     case 'car': return <Car color={color} size={14} />;
     case 'bike': return <Bike color={color} size={14} />;
@@ -15,7 +14,7 @@ const ModeIcon = ({ mode, color }: { mode: string, color: string }) => {
   }
 };
 
-export const TripCard = ({ trip, onPress }: { trip: Trip, onPress: () => void }) => {
+export const TripCard = ({ trip, onPress }) => {
   return (
     <TouchableOpacity style={styles.card} onPress={onPress}>
       <Image source={{ uri: trip.image }} style={styles.image} />

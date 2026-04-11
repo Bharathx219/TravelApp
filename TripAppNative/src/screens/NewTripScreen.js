@@ -1,12 +1,11 @@
 import React, { useState } from 'react';
-import { View, Text, StyleSheet, TouchableOpacity, TextInput, ScrollView } from 'react-native';
-import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
+import { View, Text, StyleSheet, TouchableOpacity, TextInput, ScrollView, Image } from 'react-native';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { colors, typography } from '../theme';
 import { ArrowLeft, Car, Bike, Train, Bus, Plane, Navigation, Calendar, ChevronDown, Plus } from 'lucide-react-native';
 import { mockTrips } from '../data/mockData';
-import { Image } from 'react-native';
 
-const TravelMode = ({ icon: Icon, active, onPress }: any) => (
+const TravelMode = ({ icon: Icon, active, onPress }) => (
   <TouchableOpacity 
     style={[styles.modeButton, active && styles.modeButtonActive]} 
     onPress={onPress}
@@ -15,7 +14,7 @@ const TravelMode = ({ icon: Icon, active, onPress }: any) => (
   </TouchableOpacity>
 );
 
-const NewTripScreen = ({ navigation }: any) => {
+const NewTripScreen = ({ navigation }) => {
   const [activeMode, setActiveMode] = useState('car');
   const insets = useSafeAreaInsets();
 

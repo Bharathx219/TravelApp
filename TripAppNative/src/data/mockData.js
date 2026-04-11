@@ -1,6 +1,4 @@
-import { Trip, Expense, ItineraryItem } from '../types';
-
-export const mockTrips: Trip[] = [
+export const mockTrips = [
   {
     id: '1',
     title: 'Bengaluru',
@@ -66,7 +64,7 @@ export const mockTrips: Trip[] = [
   }
 ];
 
-export const mockExpenses: Expense[] = [
+export const mockExpenses = [
   { id: 'e1', title: 'Restaurant', category: 'restaurant', paidBy: 'Shyam sundhar paid ₹4500', amount: 4500, yourShare: 1500, type: 'borrowed' },
   { id: 'e2', title: 'Flight tickets', category: 'flight', paidBy: 'Kishore paid ₹1500', amount: 1500, yourShare: 500, type: 'borrowed' },
   { id: 'e3', title: 'Cocktails night', category: 'cocktails', paidBy: 'You paid ₹2000', amount: 2000, yourShare: 500, type: 'lent' },
@@ -75,7 +73,7 @@ export const mockExpenses: Expense[] = [
   { id: 'e6', title: 'Activity', category: 'activity', paidBy: 'You paid ₹1500', amount: 1500, yourShare: 500, type: 'lent' },
 ];
 
-export const mockItinerary: ItineraryItem[] = [
+export const mockItinerary = [
   { id: 'i1', title: 'Lalbagh Botanical Garden', rating: '4.4', reviews: '164.2K', entryFee: '₹25.00', image: 'https://images.unsplash.com/photo-1599939303373-3d07817eb664?w=400&q=80' },
   { id: 'i2', title: 'Sri Chamarajendra Park', rating: '4.4', reviews: '164.2K', entryFee: 'Free', image: 'https://images.unsplash.com/photo-1549479361-ec8defbc3c08?w=400&q=80' },
   { id: 'i3', title: 'ISKCON Temple', rating: '4.4', reviews: '125.7K', entryFee: 'Free', image: 'https://images.unsplash.com/photo-1590050752117-23a9d7fc2013?w=400&q=80' },

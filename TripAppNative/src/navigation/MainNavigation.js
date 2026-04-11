@@ -1,3 +1,4 @@
+import React from 'react';
 import { NavigationContainer } from '@react-navigation/native';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
@@ -45,7 +46,7 @@ const TripsStack = () => (
   </Stack.Navigator>
 );
 
-const getTabIcon = (routeName: string, color: string) => {
+const getTabIcon = (routeName, color) => {
   if (routeName === 'Home') return <Home color={color} size={24} />;
   if (routeName === 'Trips') return <Compass color={color} size={24} />;
   if (routeName === 'Services') return <Grid color={color} size={24} />;
@@ -54,13 +55,7 @@ const getTabIcon = (routeName: string, color: string) => {
   return null;
 };
 
-const TripsTabIcon = ({
-  color,
-  focused,
-}: {
-  color: string;
-  focused: boolean;
-}) => (
+const TripsTabIcon = ({ color, focused }) => (
   <View style={styles.tripsTabIcon}>
     {focused ? <View style={styles.tripsTabIndicator} /> : null}
     <Compass color={color} size={24} />

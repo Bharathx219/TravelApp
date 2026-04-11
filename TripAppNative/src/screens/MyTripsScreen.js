@@ -1,15 +1,15 @@
 import React, { useState } from 'react';
 import { View, Text, StyleSheet, FlatList, TouchableOpacity } from 'react-native';
-import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { colors, typography } from '../theme';
 import { mockTrips } from '../data/mockData';
 import { TripCard } from '../components/TripCard';
 import { Wallet, Plus, Car, TreePine } from 'lucide-react-native';
 
-const MyTripsScreen = ({ navigation }: any) => {
+const MyTripsScreen = ({ navigation }) => {
   // Let's toggle this to false to see the Empty state, or true to see populated
   const [hasTrips] = useState(true);
-  const [activeTab, setActiveTab] = useState<'ongoing' | 'completed'>('ongoing');
+  const [activeTab, setActiveTab] = useState('ongoing');
   const insets = useSafeAreaInsets();
 
   const renderEmptyState = () => (
@@ -107,7 +107,7 @@ const styles = StyleSheet.create({
   },
   walletText: {
     fontFamily: typography.fontFamily.semiBold,
-    color: colors.text, // Actually in screenshot it looks dark
+    color: colors.text, 
     marginLeft: 4,
     fontSize: 14,
     marginTop: 2,

@@ -3,7 +3,7 @@ import { View, Text, StyleSheet, TouchableOpacity, Image, ScrollView } from 'rea
 import { colors, typography } from '../../theme';
 import { Fuel, Utensils, Bed, FileText, Plus, Zap, Navigation, Map } from 'lucide-react-native';
 
-const OverviewTab = ({ trip }: any) => {
+const OverviewTab = ({ trip }) => {
   return (
     <View style={styles.container}>
       

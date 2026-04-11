@@ -1,15 +1,15 @@
 import React, { useState } from 'react';
-import { View, Text, StyleSheet, Image, TouchableOpacity, FlatList, TextInput, Alert } from 'react-native';
+import { View, Text, StyleSheet, Image, TouchableOpacity, FlatList, TextInput } from 'react-native';
 import { colors, typography } from '../theme';
 import { ArrowLeft, Search, Check } from 'lucide-react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { mockItinerary } from '../data/mockData';
 
-const AddItineraryScreen = ({ navigation }: any) => {
+const AddItineraryScreen = ({ navigation }) => {
   const insets = useSafeAreaInsets();
-  const [addedItems, setAddedItems] = useState<string[]>([]);
+  const [addedItems, setAddedItems] = useState([]);
 
-  const toggleAdd = (id: string, name: string) => {
+  const toggleAdd = (id, name) => {
     if (addedItems.includes(id)) {
       setAddedItems(addedItems.filter(i => i !== id));
     } else {
@@ -117,7 +117,7 @@ const styles = StyleSheet.create({
     height: 64,
     borderRadius: 12,
     marginRight: 16,
-    backgroundColor: '#F3F4F6' // Placeholder while loading
+    backgroundColor: '#F3F4F6' 
   },
   itemInfo: {
     flex: 1,
@@ -125,7 +125,7 @@ const styles = StyleSheet.create({
   },
   itemTitle: {
     fontFamily: typography.fontFamily.semiBold,
-    fontSize: 14, // Slightly smaller to fit Better
+    fontSize: 14, 
     color: colors.text,
   },
   itemSub: {

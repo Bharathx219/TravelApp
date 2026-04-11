@@ -1,10 +1,10 @@
 import React, { useState } from 'react';
-import { View, Text, StyleSheet, Image, TouchableOpacity, ScrollView } from 'react-native';
+import { View, Text, StyleSheet, Image, TouchableOpacity } from 'react-native';
 import { colors, typography } from '../../theme';
-import { ArrowUp, ArrowDown, Plus, Utensils, Plane, Martini, Bus, Puzzle, Fuel, Bed, Ticket, ChevronDown } from 'lucide-react-native';
+import { ArrowUp, ArrowDown, Plus, Utensils, Plane, Martini, Bus, Fuel, Bed, Ticket, ChevronDown } from 'lucide-react-native';
 
-const ExpensesTab = ({ trip }: any) => {
-  const [activeSub, setActiveSub] = useState<'Expenses'|'Group'|'Summary'>('Expenses');
+const ExpensesTab = ({ trip }) => {
+  const [activeSub, setActiveSub] = useState('Expenses');
 
   const renderGroup = () => (
     <View style={{marginTop: 16}}>
@@ -34,7 +34,7 @@ const ExpensesTab = ({ trip }: any) => {
       
       {/* Friends List */}
       <View style={styles.friendsList}>
-         {(trip?.friends || []).map((friend: any) => (
+         {(trip?.friends || []).map((friend) => (
            <View key={friend.id} style={styles.friendRow}>
               <Image source={{uri: friend.avatar}} style={styles.friendAvatar} />
               <View style={styles.friendInfo}>
